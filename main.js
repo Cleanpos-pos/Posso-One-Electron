@@ -261,7 +261,7 @@ try {
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: 'Courier New', monospace; width: ${c}; padding: 2mm; font-size: 10pt; }
         .logo { text-align: center; margin-bottom: 2mm; }
-        .logo img { width: 100%; max-height: 28mm; object-fit: contain; }
+        .logo img { width: 100%; max-height: 70mm; object-fit: contain; }
         .footer-image img { width: 100%; max-height: 40mm; object-fit: contain; }
         .order-num { font-size: 24pt; font-weight: 900; text-align: center; }
         .order-type { font-size: 14pt; font-weight: 900; text-align: center; margin-bottom: 2mm; }
@@ -313,7 +313,7 @@ try {
   body{padding:14px 20px;font-size:24px;line-height:1.15}
   .center{text-align:center}
   .logo{text-align:center}
-  .logo img{width:100%;max-height:220px;object-fit:contain}
+  .logo img{width:100%;max-height:560px;object-fit:contain}
   .biz{font-size:40px;font-weight:800}
   .bar{background:#000;color:#fff;text-align:center;font-weight:800;padding:6px 0;margin:12px 0;font-size:30px;text-transform:uppercase}
   .meta{font-size:23px}
